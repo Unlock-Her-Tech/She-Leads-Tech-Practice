@@ -4,11 +4,13 @@ Work through the numbered TypeScript starters in order. Each file is a standalon
 
 A tree has a `root`, which is `null` when empty. Each node stores a number in `val` and has `left` and `right` children. Assume all values are distinct: every value in a node's left subtree is smaller, and every value in its right subtree is larger.
 
-| Order | Exercise | TypeScript starter |
-| --- | --- | --- |
-| 1 | Find a node | [1-find.ts](./1-find.ts) |
-| 2 | Remove a node | [2-remove.ts](./2-remove.ts) |
-| 3 | Find the second largest value | [3-findSecondLargest.ts](./3-findSecondLargest.ts) |
+| Order | Exercise | TypeScript starter | Reference solution |
+| --- | --- | --- | --- |
+| 1 | Find a node | [1-find.ts](./1-find.ts) | [Solution](./Solutions/1-find.ts) |
+| 2 | Remove a node | [2-remove.ts](./2-remove.ts) | [Solution](./Solutions/2-remove.ts) |
+| 3 | Find the second largest value | [3-findSecondLargest.ts](./3-findSecondLargest.ts) | [Solution](./Solutions/3-findSecondLargest.ts) |
+
+After attempting each exercise, review the matching file in [Solutions](./Solutions/). Each solution explains its approach and complexity and includes a commented example. Run solution files with the same command as the starters, adding `Solutions/` before the filename.
 
 ## 1. Find
 
