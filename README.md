@@ -10,12 +10,6 @@ Build confidence by solving problems independently, then compare your approach w
 2. Open the [Data structure series](Data%20structure%20series/) and choose a topic.
 3. Attempt the problems, test edge cases and note the time and space complexity before checking the solutions.
 
-## Tree traversal
-
-Practice [BFS and DFS](Data%20structure%20series/Tree%20Traversal/README.md)
-with class and method stubs. Complete the TODO methods and run the examples
-with Node.js. Instructor solutions for these exercises are not published.
-
 ## Run TypeScript locally
 
 ### Set up your tools
