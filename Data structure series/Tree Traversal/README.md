@@ -8,7 +8,10 @@ Complete the class methods in these JavaScript starters:
 Each file is self-contained. The `Node` and `BinarySearchTree` constructors
 provide the starting structure. Implement every TODO method, including
 `insert`, `find` and `contains`, before running the commented examples.
-Reference solutions for these exercises are kept locally by the instructor.
+After attempting the exercises, compare your work with the reference solutions:
+
+- [BFS solution](BFS/Solutions/BFSExercise_solution.js)
+- [DFS solution](DFS/Solutions/DFSExercise_solution.js)
 
 ## Method requirements
 
