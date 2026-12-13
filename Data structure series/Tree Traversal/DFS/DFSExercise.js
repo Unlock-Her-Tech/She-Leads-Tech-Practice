@@ -14,8 +14,32 @@ class BinarySearchTree {
 
     // Insert a finite number; return this tree, or undefined for a duplicate.
     insert(value) {
-        // TODO: implement insert.
-        throw new Error("TODO: implement insert");
+        const newNode = new Node(value);
+
+        if (this.root === null) {
+            this.root = newNode;
+            return this;
+        }
+
+        let current = this.root;
+
+        while (true) {
+            if (value === current.value) return undefined;
+
+            if (value < current.value) {
+                if (current.left === null) {
+                    current.left = newNode;
+                    return this;
+                }
+                current = current.left;
+            } else {
+                if (current.right === null) {
+                    current.right = newNode;
+                    return this;
+                }
+                current = current.right;
+            }
+        }
     }
 
     // Return the matching Node, false for an empty tree, or undefined if missing.
@@ -33,8 +57,18 @@ class BinarySearchTree {
     // Return values in node, left, right order without changing the tree.
     // Assume the tree is non-empty.
     DFSPreOrder() {
-        // TODO: implement DFSPreOrder.
-        throw new Error("TODO: implement DFSPreOrder");
+        const values = [];
+
+        function traverse(node) {
+            if (node === null) return;
+
+            values.push(node.value); // Visit the node before its children.
+            traverse(node.left);
+            traverse(node.right);
+        }
+
+        traverse(this.root);
+        return values;
     }
 
     // Return values in left, right, node order without changing the tree.
@@ -52,8 +86,7 @@ class BinarySearchTree {
     }
 }
 
-// After implementing the TODO methods, uncomment this example.
-/*
+// Example using the completed insert and preorder methods.
 const tree = new BinarySearchTree();
 tree.insert(15);
 tree.insert(20);
@@ -64,6 +97,7 @@ tree.insert(5);
 tree.insert(50);
 
 console.log(tree.DFSPreOrder()); // [15, 10, 1, 5, 12, 20, 50]
-console.log(tree.DFSPostOrder()); // [5, 1, 12, 10, 50, 20, 15]
-console.log(tree.DFSInOrder()); // [1, 5, 10, 12, 15, 20, 50]
-*/
+
+// Uncomment these after implementing the other traversal methods.
+// console.log(tree.DFSPostOrder()); // [5, 1, 12, 10, 50, 20, 15]
+// console.log(tree.DFSInOrder()); // [1, 5, 10, 12, 15, 20, 50]

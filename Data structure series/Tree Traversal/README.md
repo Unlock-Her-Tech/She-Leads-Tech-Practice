@@ -13,6 +13,28 @@ After attempting the exercises, compare your work with the reference solutions:
 - [BFS solution](BFS/Solutions/BFSExercise_solution.js)
 - [DFS solution](DFS/Solutions/DFSExercise_solution.js)
 
+## Separate solved DFS files
+
+Each file below is self-contained and includes the same `Node` and
+`BinarySearchTree` classes, completed `insert`, `find` and `contains` methods,
+and one completed traversal method:
+
+- [DFSPreOrder.js](DFS/DFSPreOrder.js): node, left, right. Includes detailed
+  comments, a tree diagram, a step-by-step trace and extra preorder examples.
+- [DFSInOrder.js](DFS/DFSInOrder.js): left, node, right.
+- [DFSPostOrder.js](DFS/DFSPostOrder.js): left, right, node.
+
+These files are ready to run. Each uses the same example tree so you can
+compare the traversal results. An empty tree returns `[]`.
+
+From the `Data structure series` directory, run:
+
+```sh
+node "Tree Traversal/DFS/DFSPreOrder.js"
+node "Tree Traversal/DFS/DFSInOrder.js"
+node "Tree Traversal/DFS/DFSPostOrder.js"
+```
+
 ## Method requirements
 
 Use finite numbers as values and preserve binary search tree ordering.
